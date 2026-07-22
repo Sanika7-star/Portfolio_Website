@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Editkaro.in — Editing That Gets Watched</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+ 
+<div class="custom-cursor" id="customCursor"></div>
+ 
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo">Editkaro<span class="dot">.in</span></a>
+    <nav class="main-nav">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <span class="status-badge"><span class="status-dot"></span>Available for new projects</span>
+      <a href="#contact" class="nav-cta">Let's talk</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+ 
+<main>
+ 
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow fade-up" style="animation-delay:0s">Social media marketing &amp; video editing agency</p>
+        <h1 class="hero-title">
+          <span class="line" style="animation-delay:0.1s">We edit stories</span>
+          <span class="line" style="animation-delay:0.22s">that <em>move audiences.</em></span>
+        </h1>
+        <p class="hero-sub fade-up" style="animation-delay:0.42s">Editkaro.in is a social media marketing and video editing agency. We craft short-form videos, long-form videos, gaming edits, football highlights, eCommerce ads, documentaries, color grades, anime edits and ad campaigns for brands that want to be seen.</p>
+      </div>
+      <div class="hero-media fade-up" style="animation-delay:0.55s">
+        <div class="hero-video-frame">
+          <video class="hero-video" autoplay muted loop playsinline id="heroVideo">
+            <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+          </video>
+          <span class="hero-media-tag">Our reel</span>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <div class="marquee">
+    <div class="marquee-track">
+      <span>Short-form <i>✦</i> Long-form <i>✦</i> Gaming <i>✦</i> Football <i>✦</i> eCommerce <i>✦</i> Documentary <i>✦</i> Color grading <i>✦</i> Anime <i>✦</i> Ads <i>✦</i> </span>
+      <span aria-hidden="true">Short-form <i>✦</i> Long-form <i>✦</i> Gaming <i>✦</i> Football <i>✦</i> eCommerce <i>✦</i> Documentary <i>✦</i> Color grading <i>✦</i> Anime <i>✦</i> Ads <i>✦</i> </span>
+    </div>
+  </div>
+ 
+  <section class="filter-section" id="work">
+    <div class="wrap">
+      <div class="filter-row" id="filterRow" role="tablist" aria-label="Filter portfolio by category">
+      </div>
+    </div>
+  </section>
+ 
+  <section class="work-section">
+    <div class="wrap">
+      <div class="work-list" id="workList" data-hovering="false">
+      </div>
+      <p class="empty-state" id="emptyState" hidden>Nothing on this filter yet.</p>
+    </div>
+  </section>
+ 
+  <div class="cursor-preview" id="cursorPreview">
+    <div class="cursor-preview-inner">
+      <span class="cursor-dot"></span>
+      <span class="cursor-play">View</span>
+    </div>
+  </div>
+ 
+  <section class="about-section" id="about">
+    <div class="wrap about-inner">
+      <p class="about-text reveal">Editkaro.in works across nine formats — short-form videos, long-form videos, gaming edits, football highlights, eCommerce ads, documentaries, color grading, anime edits and ad campaigns. Every project is edited for the platform it's built for, from the first frame to the final cut.</p>
+      <div class="about-stats">
+        <div class="stat reveal">
+          <span class="stat-num">9</span>
+          <span class="stat-label">video formats we edit</span>
+        </div>
+        <div class="stat reveal">
+          <span class="stat-num">100%</span>
+          <span class="stat-label">platform-specific editing</span>
+        </div>
+        <div class="stat reveal">
+          <span class="stat-num">24/7</span>
+          <span class="stat-label">support &amp; turnaround</span>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <section class="contact-section" id="contact">
+    <div class="wrap contact-inner">
+      <h2 class="reveal">Let's work on your<br>next <em>video.</em></h2>
+      <a href="mailto:hello@editkaro.in" class="contact-link reveal">hello@editkaro.in</a>
+    </div>
+  </section>
+ 
+</main>
+ 
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>© 2026 Editkaro.in</span>
+    <span class="local-time" id="localTime">India · —:—</span>
+    <div class="socials">
+      <a href="#">Instagram</a>
+      <a href="#">YouTube</a>
+      <a href="#">LinkedIn</a>
+    </div>
+  </div>
+</footer>
+ 
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Video preview">
+  <div class="lightbox-inner">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close preview">✕</button>
+    <div class="lightbox-media" id="lightboxMedia"></div>
+    <div class="lightbox-caption">
+      <span class="lightbox-title" id="lightboxTitle"></span>
+      <span class="lightbox-meta" id="lightboxMeta"></span>
+    </div>
+  </div>
+</div>
+ 
+<script src="script.js"></script>
+</body>
+</html>
