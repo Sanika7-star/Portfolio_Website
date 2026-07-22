@@ -196,6 +196,15 @@ if (heroVideo) {
   tryPlay();
 }
  
+// ---------- Back to top ----------
+const backToTop = document.getElementById("backToTop");
+window.addEventListener("scroll", () => {
+  backToTop.classList.toggle("visible", window.scrollY > 600);
+});
+backToTop.addEventListener("click", () => {
+  window.scrollTo({ top: 0, behavior: "smooth" });
+});
+ 
 // ---------- Mobile nav ----------
 const navToggle = document.getElementById("navToggle");
 const mainNav = document.querySelector(".main-nav");
@@ -209,5 +218,3 @@ document.querySelectorAll(".main-nav a").forEach(link => {
     navToggle.setAttribute("aria-expanded", "false");
   });
 });
- 
-
